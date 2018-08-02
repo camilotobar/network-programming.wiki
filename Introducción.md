@@ -25,3 +25,5 @@ Se llamará **topología** a la forma geométrica de configurar la red, las bás
 * Subred de comunicaciones: Interconecta los host, mandando mensajes entre ellos
 
 El intercambio de información entre dos nodos es el principal problema que buscan solucionar las redes de comunicaciones, para ser **Seguro, Confiable y Oportuno.**
+
+## Redes punto a punto vs Redes basadas en servidor
