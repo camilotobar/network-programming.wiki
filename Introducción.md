@@ -26,4 +26,7 @@ Se llamará **topología** a la forma geométrica de configurar la red, las bás
 
 El intercambio de información entre dos nodos es el principal problema que buscan solucionar las redes de comunicaciones, para ser **Seguro, Confiable y Oportuno.**
 
-## Redes punto a punto vs Redes basadas en servidor
+## Punto a punto vs Basadas en servidor
+Según diversos factores de nivel de seguridad, tipo de negocio, nivel de soporte, tráfico de la red, presupuesto disponible, necesidades de los usuarios y tamaño de la organización dependerá la mejor elección.
+
+### Punto a Punto
