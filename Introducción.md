@@ -7,7 +7,7 @@ Pueden compartir **información, base de datos, datos, dispositivos, recursos de
 * Obtención oportuna de datos e información
 * Mejoría a la organización y las comunicaciones, haciéndolas más eficientes.
 
-**Elementos de una red**
+### **Elementos de una red**
 Físicos: Nodos y enlaces.
 Lógicos: Software de comunicación y control de red.
 
