@@ -17,6 +17,11 @@ Medios: Medio de conexión
 Datos: Archivos que los servidores proporcionan
 Recursos: Elementos que ayudan a realizar tareas entre los servidores y los clientes
 
-# **Clasificación de las redes**
-Se clasifican según la distancia geográfica de los nodos en **LAN, WAN Y MAN**.
+Se clasifican según la distancia geográfica de los nodos en **LAN, WAN y MAN**.
 
+## **Estructura de una red**
+Se llamará **topología** a la forma geométrica de configurar la red, las básicas son **Bus, Estrella y Anillo**.
+* Máquinas Host: Máquinas que se interconectan
+* Subred de comunicaciones: Interconecta los host, mandando mensajes entre ellos
+
+El intercambio de información entre dos nodos es el principal problema que buscan solucionar las redes de comunicaciones, para ser **Seguro, Confiable y Oportuno.**
