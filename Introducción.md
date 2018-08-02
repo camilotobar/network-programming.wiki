@@ -1,0 +1,22 @@
+# **Red**
+Sistema de comunicación que permite el intercambio de información entre un conjunto de dispositivos autónomos, sobre una base de tiempo parcial o total.
+
+Pueden compartir **información, base de datos, datos, dispositivos, recursos de hardware**.
+* Reduciendo costos
+* Estandarizando las aplicaciones
+* Obtención oportuna de datos e información
+* Mejoría a la organización y las comunicaciones, haciéndolas más eficientes.
+
+**Elementos de una red**
+Físicos: Nodos y enlaces.
+Lógicos: Software de comunicación y control de red.
+
+Servidores: Proporcionan recursos compartidos 
+Clientes: Que tiene acceso a recursos compartidos
+Medios: Medio de conexión
+Datos: Archivos que los servidores proporcionan
+Recursos: Elementos que ayudan a realizar tareas entre los servidores y los clientes
+
+# **Clasificación de las redes**
+Se clasifican según la distancia geográfica de los nodos en **LAN, WAN Y MAN**.
+
