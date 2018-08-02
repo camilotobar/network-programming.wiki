@@ -41,3 +41,8 @@ Equipo dedicado a brindar servicios a los demás equipos de la red, son tareas c
 3. Red Institucional (**Organización**)
 4. Red de Redes (**Organizaciones**)
 
+## Modelo de Referencia
+Permite definir el alcance y la arquitectura de un sistema
+
+## Protocolos
+Reglas y procedimientos para comunicarse.
