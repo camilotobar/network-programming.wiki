@@ -30,3 +30,14 @@ El intercambio de información entre dos nodos es el principal problema que busc
 Según diversos factores de nivel de seguridad, tipo de negocio, nivel de soporte, tráfico de la red, presupuesto disponible, necesidades de los usuarios y tamaño de la organización dependerá la mejor elección.
 
 ### Punto a Punto
+No hay equipos que funcionen como servidores especializados. Son de costo bajo y de tamaño pequeño.
+
+### Basadas en Servidor
+Equipo dedicado a brindar servicios a los demás equipos de la red, son tareas complejas y variadas, soportando a miles de usuarios.
+
+# Interredes
+1. Equipos aislados (**Personas**)
+2. Equipos en Red (**Áreas funcionales**)
+3. Red Institucional (**Organización**)
+4. Red de Redes (**Organizaciones**)
+
