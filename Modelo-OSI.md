@@ -7,10 +7,13 @@ Arquitectura de red de referencia, se basa en una propuesta desarrollada por la 
 OSI, siglas de Interconexión de sistemas abiertos.
 
 ## Cuenta con 7 capas
-**1.** Protocolo de la aplicación, se debe crear una capa en donde se requiera un nivel diferente de abstracción.
+**1.** Protocolo de la aplicación, 
 
-**2.** Protocolo de presentación, cada capa debe realizar una función bien definida.
+**2.** Protocolo de presentación.
 
-**3.** Protocolo de sesión
-**4. **Protocolo de transporte
+**3.** Protocolo de sesión, 
+
+**4. **Protocolo de transporte, 
+
 **3, 2 y 1.** Protocolo interno de subred
+![](https://es.wikipedia.org/wiki/Modelo_OSI#/media/File:OSI_Model_v1.svg)
