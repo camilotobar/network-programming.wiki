@@ -1,5 +1,5 @@
-Dirección IP
-Una dirección IP es 
+## Dirección IP
+Una dirección IP es un número que identifica, de manera lógica y jerárquica, a una Interfaz en red (elemento de comunicación/conexión) de un dispositivo (computadora, tableta, portátil, smartphone) que utilice el protocolo IP.
 
 # Modelo OSI
 Arquitectura de red de referencia, se basa en una propuesta desarrollada por la ISO en el camino hacia la estandarización internacional de protocolos utilizados en las diversas capas.
