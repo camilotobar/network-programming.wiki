@@ -13,7 +13,7 @@ OSI, siglas de Interconexión de sistemas abiertos.
 
 **3.** Capa de sesión, permite establecer sesiones entre los usuarios, las cuales ofrecen el control de diálogo y el manejo de tokens.
 
-**4. ** Capa de transporte, su tarea es aceptar datos de la capa de sesión y dividirlos en partes pequeñas.
+**4.** Capa de transporte, su tarea es aceptar datos de la capa de sesión y dividirlos en partes pequeñas.
 
 **3.** Capa de red,controla la operación de la subred.
 
