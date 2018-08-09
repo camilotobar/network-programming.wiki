@@ -7,16 +7,16 @@ Arquitectura de red de referencia, se basa en una propuesta desarrollada por la 
 OSI, siglas de Interconexión de sistemas abiertos.
 
 ## Cuenta con 7 capas
-**1.** Capa de la aplicación, contiene variedad de protocolos como el HTTP que los usuarios necesita con frecuencia.
+**1. Capa de la aplicación**, contiene variedad de protocolos como el HTTP que los usuarios necesita con frecuencia.
 
-**2.** Capa de presentación, se enfoca la sintaxis y la semántica de la información transmitida.
+**2. Capa de presentación**, se enfoca la sintaxis y la semántica de la información transmitida.
 
-**3.** Capa de sesión, permite establecer sesiones entre los usuarios, las cuales ofrecen el control de diálogo y el manejo de tokens.
+**3. Capa de sesión**, permite establecer sesiones entre los usuarios, las cuales ofrecen el control de diálogo y el manejo de tokens.
 
-**4.** Capa de transporte, su tarea es aceptar datos de la capa de sesión y dividirlos en partes pequeñas.
+**4. Capa de transporte**, su tarea es aceptar datos de la capa de sesión y dividirlos en partes pequeñas.
 
-**3.** Capa de red,controla la operación de la subred.
+**3. Capa de red**, controla la operación de la subred.
 
-**2.** Capa de enlace de datos, transforma un medio de transmisión puro en una línea que esté libre de errores de transmisión.
+**2. Capa de enlace de datos**, transforma un medio de transmisión puro en una línea que esté libre de errores de transmisión.
 
-**1.** Capa Física, controla todo lo relacionado con la transmisión de bits.
+**1. Capa Física**, controla todo lo relacionado con la transmisión de bits.
