@@ -1,4 +1,4 @@
-## Dirección IP
+# Dirección IP
 Una dirección IP es un número que identifica, de manera lógica y jerárquica, a una Interfaz en red (elemento de comunicación/conexión) de un dispositivo (computadora, tableta, portátil, smartphone) que utilice el protocolo IP.
 
 # Modelo OSI
@@ -20,3 +20,9 @@ OSI, siglas de Interconexión de sistemas abiertos.
 **2. Capa de enlace de datos**, transforma un medio de transmisión puro en una línea que esté libre de errores de transmisión.
 
 **1. Capa Física**, controla todo lo relacionado con la transmisión de bits.
+
+# Firewall
+Es la parte de la red que está diseñada para bloquear el acceso no autorizado, permitiendo al mismo tiempo comunicaciones autorizadas.
+
+# Proxy Server
+Es un servidor, que sirve como intermediario entre las peticiones de recursos que realiza un cliente un otro servidor.
