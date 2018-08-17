@@ -9,10 +9,13 @@ OSI: 7, TCP/IP: 4.
 Problema en que los diseñadores no habían trabajado anteriormente con un modelo orientado a un conjunto de protocolos, haciéndolo muy general.
 
 ## OSI Desventajas:
-Mala sincronizacion: Tiempo del estandar.
-Mala tecnología: Capas muy densas y otras muy livianas, además de mucha política en el modelo.
-Malas implementaciones: Implementaciones muy lentas debido a la complejidad del modelo.
-Mala politica: Diferencias entre lo que se pensaba de los usuarios de las entidades.
+* Mala sincronizacion: Tiempo del estandar.
+* Mala tecnología: Capas muy densas y otras muy livianas, además de mucha política en el modelo.
+* Malas implementaciones: Implementaciones muy lentas debido a la complejidad del modelo.
+* Mala politica: Diferencias entre lo que se pensaba de los usuarios de las entidades.
 
 ## TCP/IP Desventajas:
+No es apropiada para describir cualquier pila de protocolos aparte de la TCP/IP.
+No era apropiada para diseñar nuevas tecnologías.
 
+## Unidades Métricas
