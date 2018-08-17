@@ -15,8 +15,8 @@ Problema en que los diseñadores no habían trabajado anteriormente con un model
 * Mala politica: Diferencias entre lo que se pensaba de los usuarios de las entidades.
 
 ## TCP/IP Desventajas:
-No es apropiada para describir cualquier pila de protocolos aparte de la TCP/IP.
-No era apropiada para diseñar nuevas tecnologías.
+* No es apropiada para describir cualquier pila de protocolos aparte de la TCP/IP.
+* No era apropiada para diseñar nuevas tecnologías.
 
 ## Unidades Métricas
 ![](https://i2.wp.com/www.actiludis.com/wp-content/uploads/2009/04/multiplosysubmultiplos.gif)
