@@ -13,7 +13,9 @@ OSI: 7, TCP/IP: 4.
 
 ## OSI Desventajas:
 Mala sincronizacion: Tiempo del estandar.
-Mala tecnología: .
-Malas implementaciones:
-Mala politica:
+Mala tecnología: Capas muy densas y otras muy livianas, además de mucha política en el modelo.
+Malas implementaciones: Implementaciones muy lentas debido a la complejidad del modelo.
+Mala politica: Diferencias entre lo que se pensaba de los usuarios de las entidades.
+
+
 
