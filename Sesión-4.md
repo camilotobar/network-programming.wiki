@@ -1,4 +1,4 @@
-Diferencia entre OSI y TCP/IP
+# Diferencia entre OSI y TCP/IP
 OSi:
 Conceptos básicos
 Servicios: Lo que hace la capa, nada de interacción
@@ -11,7 +11,7 @@ Problema en que los diseñadores no habían trabajado anteriormente con un model
 
 OSI: 7, TCP/IP: 4.
 
-OSI Desventajas:
+## OSI Desventajas:
 Mala sincronizacion: Tiempo del estandar.
 Mala tecnología: .
 Malas implementaciones:
