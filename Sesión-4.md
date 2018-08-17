@@ -1,4 +1,4 @@
-# Diferencia entre OSI y TCP/IP
+# Diferencia entre Modelo OSI y TCP/IP
 La principal diferencia son los conceptos básicos del desacople del modelo OSI:
 **Servicios:** Lo que hace la capa, nada de interacción
 **Interfaces:** Cómo se comunican las capas inmediatamentte anteriores
