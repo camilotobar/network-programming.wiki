@@ -3,9 +3,9 @@ La principal diferencia son los conceptos básicos del desacople del modelo OSI:
 **Servicios:** Lo que hace la capa, nada de interacción
 **Interfaces:** Cómo se comunican las capas inmediatamentte anteriores
 **Protocolos:** Que protocolos utilizar que realicen el mismo trabajo
-OSI Explicita la distinción entre estos conceptos, otra diferencia obvia es el número de capas: 
-OSI: 7, TCP/IP: 4.
 
+OSI Explicita la distinción entre estos conceptos, otra diferencia obvia es el número de capas: 
+OSI: 7, TCP/IP: 4. 
 Problema en que los diseñadores no habían trabajado anteriormente con un modelo orientado a un conjunto de protocolos, haciéndolo muy general.
 
 ## OSI Desventajas:
@@ -14,5 +14,5 @@ Mala tecnología: Capas muy densas y otras muy livianas, además de mucha polít
 Malas implementaciones: Implementaciones muy lentas debido a la complejidad del modelo.
 Mala politica: Diferencias entre lo que se pensaba de los usuarios de las entidades.
 
-
+## TCP/IP Desventajas:
 
