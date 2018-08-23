@@ -1,5 +1,7 @@
 # Arquitectura Cliente/Servidor
-Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre **servidores** (Proveedores de recursos) y los que necesitan estos recursos llamados **clientes**.
+Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre **servidores** y los que necesitan estos recursos llamados **clientes**. 
+
+Esta arquitectura permite separar a los demandantes de recursos con los proveedores de estos, ayudando a centralizar la lógica del negocio y diferentes ámbitos de la capa del sistema, como la autenticación y el manejo de los datos sensibles, en una sóla aplicación en ejecución.
 
 **Cliente**: Nodo de red que realiza peticiones al servidor, solicitando información específica de acuerdo a unos parámetros dados en los diferentes request.
 
