@@ -1,14 +1,14 @@
 # Arquitectura Cliente/Servidor
 Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre **servidores** (Proveedores de recursos) y los que necesitan estos recursos llamados **clientes**.
 
-**Cliente**: realiza peticiones al servidor, solicitando información específica de acuerdo a unos parámetros dados en los diferentes request.
+**Cliente**: Nodo de red que realiza peticiones al servidor, solicitando información específica de acuerdo a unos parámetros dados en los diferentes request.
 
-**Servidor**: está disponible para escuchar las diferentes solicitudes de clientes, autenticando la validez de la conexión y entregando una respuesta a cada request dependiendo de los parámetros entregados.
+**Servidor**: Nodo de red que está disponible para escuchar las diferentes solicitudes de clientes, autenticando la validez de la conexión y entregando una respuesta a cada request dependiendo de los parámetros entregados.
 
 ![](http://prescom.cl/images/Arquitectura_ClienteServidor4.png)
 
 ## Sockets
-pueden intercambiar cualquier flujo de datos de manera íntegra, generalmente  fiable y ordenada.
+Es un conector de red que permite intercambiar cualquier flujo de datos de manera íntegra, generalmente  fiable y ordenada.
 
 ## Puertos
 Interfaces de tipo físicas o lógicas a través de la cuales se pueden enviar y recibir los diferentes tipos de datos entre los nodos de una conexión a red.
