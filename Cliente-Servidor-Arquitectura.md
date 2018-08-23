@@ -3,6 +3,8 @@ Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre *
 
 **Cliente**: realiza peticiones al servidor, solicitando información específica de acuerdo a unos parámetros dados en los diferentes request.
 
+![](http://prescom.cl/images/Arquitectura_ClienteServidor4.png)
+
 **Servidor**: está disponible para escuchar las diferentes solicitudes de clientes, autenticando la validez de la conexión y entregando una respuesta a cada request dependiendo de los parámetros entregados.
 
 ## Sockets
