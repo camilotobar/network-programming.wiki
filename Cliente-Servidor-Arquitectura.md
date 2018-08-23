@@ -15,4 +15,4 @@ Interfaces de tipo físicas o lógicas a través de la cuales se pueden enviar y
 
 ![](http://2.bp.blogspot.com/-Hx6dwtBYaI8/Vp7dPlpVQOI/AAAAAAAAClg/Gg8aMV0eeYw/s1600/09%2BSockets%2By%2Bpuertos.png)
 
-_Recursos gráficos de: http://2.bp.blogspot.com/-Hx6dwtBYaI8,http://prescom.cl_
+_Recursos gráficos de: http://2.bp.blogspot.com/-Hx6dwtBYaI8, http://prescom.cl_
