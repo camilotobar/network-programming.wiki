@@ -7,4 +7,6 @@ Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre *
 
 ## Sockets
 
+
 ## Puertos
+Interfaz física o de tipo lógico a través de la cual se pueden enviar y recibir los diferentes tipos de datos en una conexión a red.
