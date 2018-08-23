@@ -1,3 +1,10 @@
-# Arquitectura Cliente-Servidor
+# Arquitectura Cliente/Servidor
 Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre **servidores** (Proveedores de recursos) y los que necesitan estos recursos llamados **clientes**.
 
+**Cliente**: realiza peticiones al servidor, solicitando información específica de acuerdo a unos parámetros dados en los diferentes request.
+
+**Servidor**: está disponible para escuchar las diferentes solicitudes de clientes, autenticando la validez de la conexión y entregando una respuesta a cada request dependiendo de los parámetros entregados.
+
+## Sockets
+
+## Puertos
