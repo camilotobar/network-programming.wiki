@@ -10,3 +10,4 @@ Modelo de arquitectura en la cual las diferentes ejecuciones se reparten entre *
 
 ## Puertos
 Interfaz física o de tipo lógico a través de la cual se pueden enviar y recibir los diferentes tipos de datos en una conexión a red.
+![](http://2.bp.blogspot.com/-Hx6dwtBYaI8/Vp7dPlpVQOI/AAAAAAAAClg/Gg8aMV0eeYw/s1600/09%2BSockets%2By%2Bpuertos.png)
