@@ -18,3 +18,18 @@ Componente de cliente que debe:
 * **c.** Enviar al servidor los datos que necesite para procesar su solicitud.
 * **d.** Recibir la respuesta del servidor.
 
+# Medios de transmisión
+* Medios de transmisión guiados: Como cable de cobre y fibra óptica.
+* Medios de transmisión inalámbricos: Como radio terrestre.
+* Medios de transmisión satélites.
+
+## Medios de transmisión guiados
+### Medios magnéticos
+Se almacenan en cintas o medios removibles (Ej DVD), se transportan físicamente y se leen. La ventaja radica en su eficiencia en aplicaciones en las que el ancho de banda o el costo por bit transportado es factor clave.
+
+### Par Trenzado
+Consta de dos cables de cobre aislados, se encuentran trenzados de forma helicoidal, como una molécula de ADN, aquellos se pueden usar para transmitir la información analógica o digital. Su ancho de banda depende del grosor del cable y de la distancia que cubre.
+
+Una aplicación común es el sistema telefónico, donde se conectan a una central municipal telefónica.
+
+**Tipos de enlaces:**
