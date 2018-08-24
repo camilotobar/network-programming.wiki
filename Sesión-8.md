@@ -33,3 +33,5 @@ Consta de dos cables de cobre aislados, se encuentran trenzados de forma helicoi
 Una aplicación común es el sistema telefónico, donde se conectan a una central municipal telefónica.
 
 **Tipos de enlaces:** Full-Duplex (Ambas direcciones), Half-Duplex (No ambas direcciones a la vez) y Simplex (Un sólo sentido).
+
+**UTP:** Par Trenzado sin Blindaje, que están constituidos tan sólo de alambres y aislantes. El blindaje reduce la susceptibilidad a interferencias externas y la diafonía con otros cables cercanos para cumplir con las especificaciones más exigentes de rendimiento.
