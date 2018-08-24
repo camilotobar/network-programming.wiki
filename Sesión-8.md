@@ -17,3 +17,4 @@ Componente de cliente que debe:
 * **b.** Crear los flujos I/O que actuarán como canal de comunicaciones del lado del cliente.
 * **c.** Enviar al servidor los datos que necesite para procesar su solicitud.
 * **d.** Recibir la respuesta del servidor.
+
