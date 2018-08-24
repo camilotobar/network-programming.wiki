@@ -35,3 +35,8 @@ Una aplicación común es el sistema telefónico, donde se conectan a una centra
 **Tipos de enlaces:** Full-Duplex (Ambas direcciones), Half-Duplex (No ambas direcciones a la vez) y Simplex (Un sólo sentido).
 
 **UTP:** Par Trenzado sin Blindaje, que están constituidos tan sólo de alambres y aislantes. El blindaje reduce la susceptibilidad a interferencias externas  con las especificaciones más exigentes de rendimiento.
+
+### Cable Coaxial
+Tiene **mejor blindaje y mayor ancho de banda** que los UTP, por lo que puede abarcar mayores distancias a velocidades más altas. 
+
+Hay dos tipos de cable coaxial que se utilizan ampliamente: **50 ohms** es uno de ellos y se utiliza por lo general cuando se tiene pensado emplear una transmisión digital desde el inicio; **75 ohms** y se utiliza para la transmisión analógica y la televisión por cable.
