@@ -32,4 +32,4 @@ Consta de dos cables de cobre aislados, se encuentran trenzados de forma helicoi
 
 Una aplicación común es el sistema telefónico, donde se conectan a una central municipal telefónica.
 
-**Tipos de enlaces:**
+**Tipos de enlaces:** Full-Duplex (Ambas direcciones), Half-Duplex (No ambas direcciones a la vez) y Simplex (Un sólo sentido).
